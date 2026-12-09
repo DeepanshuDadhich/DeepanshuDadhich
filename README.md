@@ -1,69 +1,49 @@
-<!-- ============ ANIMATED BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Deepanshu%20Dadhich&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20%E2%80%A2%20Founder%20%E2%80%A2%20AI%2FML%20Engineer&descAlignY=58&descSize=18" width="100%" />
+  <img src="assets/hero.svg" width="100%" alt="Deepanshu Dadhich — builder, founder, AI/ML engineer" />
 </p>
 
-<!-- ============ TYPING INTRO ============ -->
 <p align="center">
-  <a href="https://github.com/DeepanshuDadhich">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Deepanshu+%F0%9F%91%8B;Full-stack+dev+%E2%80%A2+AI%2FML+student;Co-founder+%40+NotesLite%2B;Open+source+contributor+%F0%9F%8C%8D;Turning+ideas+into+products+%E2%9A%A1" alt="Typing intro" />
-  </a>
+  <a href="https://linkedin.com/in/deepanshu-dadhich-b09330382"><img src="https://img.shields.io/badge/LinkedIn-07080f?style=for-the-badge&logo=linkedin&logoColor=00f0ff" /></a>
+  <a href="mailto:deepanshudadhich7@gmail.com"><img src="https://img.shields.io/badge/Email-07080f?style=for-the-badge&logo=gmail&logoColor=ff2bd6" /></a>
+  <a href="https://github.com/DeepanshuDadhich?tab=repositories"><img src="https://img.shields.io/badge/Repos-07080f?style=for-the-badge&logo=github&logoColor=7b5cff" /></a>
+  <img src="https://komarev.com/ghpvc/?username=DeepanshuDadhich&style=for-the-badge&color=ff2bd6&label=VISITORS" />
 </p>
 
-<!-- ============ BADGES ============ -->
+<img src="assets/h-about.svg" width="100%" />
+
 <p align="center">
-  <a href="https://linkedin.com/in/deepanshu-dadhich-b09330382"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:deepanshudadhich7@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=DeepanshuDadhich&style=for-the-badge&color=36BCF7&label=Profile+Views" />
+  <img src="assets/terminal.svg" width="100%" alt="whoami terminal" />
 </p>
 
----
-
-### 🧑‍💻 About me
-
-```js
-const deepanshu = {
-  studying:   "B.Tech CSE (AI & ML) @ Polaris School of Technology, Bangalore",
-  building:   ["NotesLite+ (co-founder)", "Light Studios (founder)"],
-  experience: [
-    "Gen AI Product Growth Intern @ Hoogway.ai",
-    "Full Stack Developer @ Hind Polymers",
-  ],
-  roles:      ["VP, Organising Committee @ Polaris"],
-  organised:  "7+ flagship events incl. Vibeathon — ~1,500 builders with Replit",
-  currently:  "Contributing to cloud-native & security open source 🌍",
-  askMeAbout: ["Full-stack builds", "Gen AI products", "Hackathons", "Community + GTM"],
-};
-```
-
-### 🛠️ Tech stack
+<img src="assets/h-stack.svg" width="100%" />
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,mongodb,supabase,postgres,tailwind,html,css,git,github,vercel&perline=8" />
+    <img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,mongodb,supabase,postgres,tailwind,git,github,vercel&perline=7&theme=dark" />
   </a>
 </p>
 
-### 🚀 Featured work
+<img src="assets/h-work.svg" width="100%" />
 
-| Project | What it is | Built with |
-|---|---|---|
-| 📝 **[NotesLite+](https://github.com/DeepanshuDadhich/noteslite)** | All-in-one knowledge workspace for students — Top 5 at Polaris Demo Day | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB) |
+<p align="center">
+  <a href="https://github.com/DeepanshuDadhich/noteslite"><img src="assets/card-noteslite.svg" width="100%" alt="NotesLite+" /></a>
+</p>
 
-### 🌍 Open source contributions
+<img src="assets/h-oss.svg" width="100%" />
 
-| Project | What it is | Org |
-|---|---|---|
-| 🔐 **[Minder](https://github.com/mindersec/minder)** | Software supply chain security platform | ![OpenSSF](https://img.shields.io/badge/-OpenSSF-F05A28?logo=opensourceinitiative&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white) |
-| 📦 **[urunc](https://github.com/urunc-dev/urunc)** | Container runtime for unikernels — "runc for unikernels" | ![CNCF](https://img.shields.io/badge/-CNCF%20Sandbox-0086FF?logo=cncf&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white) |
+<p align="center">
+  <a href="https://github.com/mindersec/minder"><img src="assets/card-minder.svg" width="49%" alt="Minder" /></a>
+  <a href="https://github.com/urunc-dev/urunc"><img src="assets/card-urunc.svg" width="49%" alt="urunc" /></a>
+</p>
 
-### 💼 Experience
+<img src="assets/h-exp.svg" width="100%" />
 
-![Hoogway](https://img.shields.io/badge/Hoogway.ai-Gen%20AI%20Product%20Growth%20Intern-8A2BE2?style=for-the-badge)
-![Hind Polymers](https://img.shields.io/badge/Hind%20Polymers-Full%20Stack%20Developer-0A66C2?style=for-the-badge)
-![Polaris](https://img.shields.io/badge/Polaris-VP%2C%20Organising%20Committee-FF6B35?style=for-the-badge)
+<p align="center">
+  <img src="assets/timeline.svg" width="100%" alt="Experience: Hoogway.ai, Hind Polymers, Polaris" />
+</p>
 
-<!-- ============ CONTRIBUTION SNAKE (generated by .github/workflows/snake.yml) ============ -->
+<img src="assets/h-grid.svg" width="100%" />
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeepanshuDadhich/DeepanshuDadhich/output/github-contribution-grid-snake-dark.svg" />
@@ -72,7 +52,6 @@ const deepanshu = {
   </picture>
 </p>
 
-<!-- ============ FOOTER WAVE ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+  <a href="https://linkedin.com/in/deepanshu-dadhich-b09330382"><img src="assets/footer.svg" width="100%" alt="Let's build something wild" /></a>
 </p>
