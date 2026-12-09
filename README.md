@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/deepanshu-dadhich-b09330382"><img src="https://img.shields.io/badge/LinkedIn-07080f?style=for-the-badge&logo=linkedin&logoColor=00f0ff" /></a>
-  <a href="mailto:deepanshudadhich7@gmail.com"><img src="https://img.shields.io/badge/Email-07080f?style=for-the-badge&logo=gmail&logoColor=ff2bd6" /></a>
-  <a href="https://github.com/DeepanshuDadhich?tab=repositories"><img src="https://img.shields.io/badge/Repos-07080f?style=for-the-badge&logo=github&logoColor=7b5cff" /></a>
-  <img src="https://komarev.com/ghpvc/?username=DeepanshuDadhich&style=for-the-badge&color=ff2bd6&label=VISITORS" />
+  <a href="mailto:deepanshudadhich7@gmail.com"><img src="https://img.shields.io/badge/Email-07080f?style=for-the-badge&logo=gmail&logoColor=3b82f6" /></a>
+  <a href="https://github.com/DeepanshuDadhich?tab=repositories"><img src="https://img.shields.io/badge/Repos-07080f?style=for-the-badge&logo=github&logoColor=2dd4bf" /></a>
+  <img src="https://komarev.com/ghpvc/?username=DeepanshuDadhich&style=for-the-badge&color=3b82f6&label=VISITORS" />
 </p>
 
 <img src="assets/h-about.svg" width="100%" />
